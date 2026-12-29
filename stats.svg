@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 304" width="840" height="304">
+<defs>
+<linearGradient id="bg" x2="1" y2=".5"><stop stop-color="#101334"/><stop offset="1" stop-color="#251949"/></linearGradient>
+<linearGradient id="bars" x2="0" y2="1"><stop stop-color="#79f3f0"/><stop offset="1" stop-color="#8471ff"/></linearGradient>
+</defs>
+<rect width="840" height="304" rx="14" fill="url(#bg)"/>
+<path d="M28 111H812M475 134V280" stroke="#423965"/>
+<g font-family="Arial, sans-serif" fill="#f3f5ff">
+<text x="105" y="53" font-size="34" font-weight="700" fill="#72f6ec" text-anchor="middle">123</text>
+<text x="105" y="83" font-size="16" font-weight="500" fill="#ced1ef" text-anchor="middle">公开仓库</text>
+<text x="315" y="53" font-size="34" font-weight="700" fill="#b4a0ff" text-anchor="middle">240</text>
+<text x="315" y="83" font-size="16" font-weight="500" fill="#ced1ef" text-anchor="middle">Stars</text>
+<text x="525" y="53" font-size="34" font-weight="700" fill="#ff92be" text-anchor="middle">66</text>
+<text x="525" y="83" font-size="16" font-weight="500" fill="#ced1ef" text-anchor="middle">Forks</text>
+<text x="735" y="53" font-size="34" font-weight="700" fill="#ffbe85" text-anchor="middle">33</text>
+<text x="735" y="83" font-size="16" font-weight="500" fill="#ced1ef" text-anchor="middle">Followers</text>
+<text x="28" y="152" font-size="18" font-weight="700" fill="#f3f5ff" text-anchor="start">近一年贡献</text>
+<text x="444" y="153" font-size="26" font-weight="700" fill="#72f6ec" text-anchor="end">134</text>
+<rect x="28.0" y="248" width="5.5" height="3" rx="2" fill="#494371"/>
+<rect x="35.8" y="248" width="5.5" height="3" rx="2" fill="url(#bars)"/>
+<rect x="43.7" y="248" width="5.5" height="3" rx="2" fill="#494371"/>
+<rect x="51.5" y="174" width="5.5" height="77" rx="2" fill="url(#bars)"/>
+<rect x="59.4" y="234" width="5.5" height="17" rx="2" fill="url(#bars)"/>
+<rect x="67.2" y="215" width="5.5" height="36" rx="2" fill="url(#bars)"/>
+<rect x="75.1" y="228" width="5.5" height="23" rx="2" fill="url(#bars)"/>
+<rect x="82.9" y="248" width="5.5" height="3" rx="2" fill="#494371"/>
+<rect x="90.8" y="215" width="5.5" height="36" rx="2" fill="url(#bars)"/>
+<rect x="98.6" y="242" width="5.5" height="9" rx="2" fill="url(#bars)"/>
+<rect x="106.5" y="248" width="5.5" height="3" rx="2" fill="url(#bars)"/>
+<rect x="114.3" y="248" width="5.5" height="3" rx="2" fill="#494371"/>
+<rect x="122.2" y="248" width="5.5" height="3" rx="2" fill="url(#bars)"/>
+<rect x="130.0" y="243" width="5.5" height="8" rx="2" fill="url(#bars)"/>
+<rect x="137.9" y="248" width="5.5" height="3" rx="2" fill="#494371"/>
+<rect x="145.7" y="248" width="5.5" height="3" rx="2" fill="#494371"/>
+<rect x="153.6" y="248" width="5.5" height="3" rx="2" fill="#494371"/>
+<rect x="161.4" y="248" width="5.5" height="3" rx="2" fill="url(#bars)"/>
+<rect x="169.3" y="245" width="5.5" height="6" rx="2" fill="url(#bars)"/>
+<rect x="177.1" y="248" width="5.5" height="3" rx="2" fill="#494371"/>
+<rect x="185.0" y="248" width="5.5" height="3" rx="2" fill="#494371"/>
+<rect x="192.8" y="248" width="5.5" height="3" rx="2" fill="#494371"/>
+<rect x="200.7" y="242" width="5.5" height="9" rx="2" fill="url(#bars)"/>
+<rect x="208.5" y="234" width="5.5" height="17" rx="2" fill="url(#bars)"/>
+<rect x="216.4" y="248" width="5.5" height="3" rx="2" fill="#494371"/>
+<rect x="224.2" y="248" width="5.5" height="3" rx="2" fill="url(#bars)"/>
+<rect x="232.1" y="248" width="5.5" height="3" rx="2" fill="#494371"/>
+<rect x="239.9" y="248" width="5.5" height="3" rx="2" fill="#494371"/>
+<rect x="247.8" y="248" width="5.5" height="3" rx="2" fill="#494371"/>
+<rect x="255.6" y="248" width="5.5" height="3" rx="2" fill="#494371"/>
+<rect x="263.5" y="248" width="5.5" height="3" rx="2" fill="#494371"/>
+<rect x="271.3" y="248" width="5.5" height="3" rx="2" fill="#494371"/>
+<rect x="279.2" y="248" width="5.5" height="3" rx="2" fill="#494371"/>
+<rect x="287.0" y="248" width="5.5" height="3" rx="2" fill="#494371"/>
+<rect x="294.9" y="248" width="5.5" height="3" rx="2" fill="#494371"/>
+<rect x="302.7" y="248" width="5.5" height="3" rx="2" fill="#494371"/>
+<rect x="310.6" y="248" width="5.5" height="3" rx="2" fill="#494371"/>
+<rect x="318.4" y="248" width="5.5" height="3" rx="2" fill="#494371"/>
+<rect x="326.3" y="248" width="5.5" height="3" rx="2" fill="#494371"/>
+<rect x="334.1" y="248" width="5.5" height="3" rx="2" fill="#494371"/>
+<rect x="342.0" y="248" width="5.5" height="3" rx="2" fill="#494371"/>
+<rect x="349.8" y="248" width="5.5" height="3" rx="2" fill="#494371"/>
+<rect x="357.7" y="248" width="5.5" height="3" rx="2" fill="#494371"/>
+<rect x="365.5" y="248" width="5.5" height="3" rx="2" fill="#494371"/>
+<rect x="373.4" y="248" width="5.5" height="3" rx="2" fill="#494371"/>
+<rect x="381.2" y="248" width="5.5" height="3" rx="2" fill="#494371"/>
+<rect x="389.1" y="248" width="5.5" height="3" rx="2" fill="#494371"/>
+<rect x="396.9" y="248" width="5.5" height="3" rx="2" fill="#494371"/>
+<rect x="404.8" y="248" width="5.5" height="3" rx="2" fill="#494371"/>
+<rect x="412.6" y="248" width="5.5" height="3" rx="2" fill="#494371"/>
+<rect x="420.5" y="248" width="5.5" height="3" rx="2" fill="#494371"/>
+<rect x="428.3" y="248" width="5.5" height="3" rx="2" fill="#494371"/>
+<rect x="436.2" y="245" width="5.5" height="6" rx="2" fill="url(#bars)"/>
+<text x="28" y="277" font-size="13" font-weight="500" fill="#b0add3" text-anchor="start">每周贡献次数</text>
+<text x="444" y="277" font-size="13" font-weight="500" fill="#b0add3" text-anchor="end">本周</text>
+<text x="502" y="152" font-size="18" font-weight="700" fill="#f3f5ff" text-anchor="start">主要语言</text>
+<text x="812" y="152" font-size="13" font-weight="500" fill="#b0add3" text-anchor="end">按非 Fork 仓库数</text>
+<text x="502" y="181" font-size="15" font-weight="500" fill="#f3f5ff" text-anchor="start">JavaScript</text>
+<rect x="608" y="171" width="167" height="9" rx="4" fill="#40375e"/><rect x="608" y="171" width="167.0" height="9" rx="4" fill="#72f6ec"/>
+<text x="812" y="181" font-size="15" font-weight="700" fill="#72f6ec" text-anchor="end">23</text>
+<text x="502" y="205" font-size="15" font-weight="500" fill="#f3f5ff" text-anchor="start">Java</text>
+<rect x="608" y="195" width="167" height="9" rx="4" fill="#40375e"/><rect x="608" y="195" width="50.8" height="9" rx="4" fill="#b4a0ff"/>
+<text x="812" y="205" font-size="15" font-weight="700" fill="#b4a0ff" text-anchor="end">7</text>
+<text x="502" y="229" font-size="15" font-weight="500" fill="#f3f5ff" text-anchor="start">PHP</text>
+<rect x="608" y="219" width="167" height="9" rx="4" fill="#40375e"/><rect x="608" y="219" width="43.6" height="9" rx="4" fill="#ff92be"/>
+<text x="812" y="229" font-size="15" font-weight="700" fill="#ff92be" text-anchor="end">6</text>
+<text x="502" y="253" font-size="15" font-weight="500" fill="#f3f5ff" text-anchor="start">CSS</text>
+<rect x="608" y="243" width="167" height="9" rx="4" fill="#40375e"/><rect x="608" y="243" width="21.8" height="9" rx="4" fill="#ffbe85"/>
+<text x="812" y="253" font-size="15" font-weight="700" fill="#ffbe85" text-anchor="end">3</text>
+<text x="502" y="277" font-size="15" font-weight="500" fill="#f3f5ff" text-anchor="start">Gettext Catalog</text>
+<rect x="608" y="267" width="167" height="9" rx="4" fill="#40375e"/><rect x="608" y="267" width="7.3" height="9" rx="4" fill="#8bc5ff"/>
+<text x="812" y="277" font-size="15" font-weight="700" fill="#8bc5ff" text-anchor="end">1</text>
+</g></svg>
