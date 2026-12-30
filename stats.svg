@@ -15,7 +15,7 @@
 <text x="735" y="53" font-size="34" font-weight="700" fill="#ffbe85" text-anchor="middle">33</text>
 <text x="735" y="83" font-size="16" font-weight="500" fill="#ced1ef" text-anchor="middle">Followers</text>
 <text x="28" y="152" font-size="18" font-weight="700" fill="#f3f5ff" text-anchor="start">近一年贡献</text>
-<text x="444" y="153" font-size="26" font-weight="700" fill="#72f6ec" text-anchor="end">134</text>
+<text x="444" y="153" font-size="26" font-weight="700" fill="#72f6ec" text-anchor="end">135</text>
 <rect x="28.0" y="248" width="5.5" height="3" rx="2" fill="#494371"/>
 <rect x="35.8" y="248" width="5.5" height="3" rx="2" fill="url(#bars)"/>
 <rect x="43.7" y="248" width="5.5" height="3" rx="2" fill="#494371"/>
@@ -68,7 +68,7 @@
 <rect x="412.6" y="248" width="5.5" height="3" rx="2" fill="#494371"/>
 <rect x="420.5" y="248" width="5.5" height="3" rx="2" fill="#494371"/>
 <rect x="428.3" y="248" width="5.5" height="3" rx="2" fill="#494371"/>
-<rect x="436.2" y="245" width="5.5" height="6" rx="2" fill="url(#bars)"/>
+<rect x="436.2" y="243" width="5.5" height="8" rx="2" fill="url(#bars)"/>
 <text x="28" y="277" font-size="13" font-weight="500" fill="#b0add3" text-anchor="start">每周贡献次数</text>
 <text x="444" y="277" font-size="13" font-weight="500" fill="#b0add3" text-anchor="end">本周</text>
 <text x="502" y="152" font-size="18" font-weight="700" fill="#f3f5ff" text-anchor="start">主要语言</text>
